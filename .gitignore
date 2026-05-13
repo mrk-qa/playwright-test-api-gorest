@@ -1,0 +1,7 @@
+/test-results
+/node_modules
+/.vscode
+/dist
+.env
+package-lock.json
+/playwright-report
